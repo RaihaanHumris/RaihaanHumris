@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E40AF,100:06B6D4&height=230&section=header&text=Raihaan%20Humris&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Web%20and%20Mobile%20Developer%20%7C%20MAKN%20Ende&descAlignY=58&descAlign=50" width="100%" alt="Raihaan Humris Banner" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=Hello%2C+I%27m+Muhammad+Raihaan+Humris+%F0%9F%91%8B;Full-Stack+Web+and+Mobile+Developer;Building+with+AI%2C+Not+Copy-Pasting+from+AI;Laravel+%7C+React+%7C+Next.js+%7C+Flutter+Builder;Building+Clean%2C+Scalable%2C+and+Modern+Applications" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=23&duration=3500&pause=1200&color=38BDF8&center=true&vCenter=true&width=780&lines=Hello%2C+I%27m+Muhammad+Raihaan+Humris+%F0%9F%91%8B;Full-Stack+Web+and+Mobile+Developer;Building+with+AI%2C+Not+Copy-Pasting+from+AI;Laravel+%7C+React+%7C+Next.js+%7C+Flutter+Builder;Building+Clean%2C+Scalable%2C+and+Modern+Applications" alt="Typing SVG" />
   </a>
 
   <p align="center">
