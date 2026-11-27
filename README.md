@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E40AF,100:06B6D4&height=230&section=header&text=Raihaan%20Humris&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Web%20%26%20Mobile%20Developer%20%7C%20MAKN%20Ende&descAlignY=58&descAlign=50" width="100%" alt="Raihaan Humris Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E40AF,100:06B6D4&height=230&section=header&text=Raihaan%20Humris&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Web%20and%20Mobile%20Developer%20%7C%20MAKN%20Ende&descAlignY=58&descAlign=50" width="100%" alt="Raihaan Humris Banner" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=38BDF8&center=true&vCenter=true&width=800&lines=Hello%2C+I'm+Muhammad+Raihaan+Humris+%F0%9F%91%8B;Full-Stack+Web+%26+Mobile+Developer;Building+WITH+AI+%E2%80%94+Not+Copy-Pasting+FROM+AI;Laravel+%7C+React+%7C+Next.js+%7C+Flutter+Builder;Crafting+Clean%2C+Scalable+%26+Maintainable+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=Hello%2C+I%27m+Muhammad+Raihaan+Humris+%F0%9F%91%8B;Full-Stack+Web+and+Mobile+Developer;Building+with+AI%2C+Not+Copy-Pasting+from+AI;Laravel+%7C+React+%7C+Next.js+%7C+Flutter+Builder;Building+Clean%2C+Scalable%2C+and+Modern+Applications" alt="Typing SVG" />
   </a>
 
   <p align="center">
-    <img src="https://img.shields.io/badge/Mindset-Building_with_AI%2C_Not_Copy--Pasting-06B6D4?style=for-the-badge&labelColor=0F172A" alt="Building with AI, Not Copy-Pasting" />
-    <img src="https://img.shields.io/badge/Status-Open_for_Internship_(PKL)-10B981?style=for-the-badge&labelColor=0F172A" alt="Open for Internship / PKL" />
+    <img src="https://img.shields.io/badge/Building_with_AI-Not_Copy_Paste-06B6D4?style=for-the-badge&labelColor=0F172A" alt="Building with AI, Not Copy Paste" />
+    <img src="https://img.shields.io/badge/Status-Open_for_Internship_PKL-10B981?style=for-the-badge&labelColor=0F172A" alt="Open for Internship PKL" />
   </p>
 
   <p align="center">
@@ -122,6 +122,16 @@ Saya percaya bahwa developer modern tidak hanya harus cepat, tetapi juga **berta
 ---
 
 ## 📊 GitHub Analytics & Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaihaanHumris/RaihaanHumris/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RaihaanHumris/RaihaanHumris/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/RaihaanHumris/RaihaanHumris/output/github-snake.svg" width="100%" />
+  </picture>
+</div>
+
+<br/>
 
 <div align="center">
   <img height="170em" src="https://github-readme-stats.shion.dev/api?username=RaihaanHumris&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="Raihaan's GitHub Stats" />
